@@ -1,0 +1,10 @@
+Modulo,Descrizione,Funzionalita,Completezza,Grafica,Priorita
+Dashboard,Cruscotto operativo con KPI sintetici e accesso rapido ai moduli,9,8,9,Alta
+Anagrafica Cliente,Gestione dati impresa da visura e informazioni manuali,9,8,8,Alta
+Business Plan,Elaborazione piano N0-N+4 con investimento rate tasso e scenari,10,9,8,Altissima
+Bilancio e Indici,Analisi ricavi margini DSCR PFN EBITDA cash flow,9,8,8,Alta
+Centrale Rischi,Caricamento CR e lettura esposizioni sconfinamenti garanzie scaduti,9,8,8,Alta
+Documenti,Archivio per cliente con categorie anteprima ricerca e download,8,8,8,Alta
+Report PDF,Generazione dossier banca e sintesi illustrativa,9,9,9,Altissima
+Scoring,Valutazione merito creditizio e rating sintetico,8,7,8,Media
+GitHub Streamlit,Struttura pronta per pubblicazione web app,8,8,8,Alta

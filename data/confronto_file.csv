@@ -1,0 +1,7 @@
+File,Tipo,Contenuto principale,Punti forti,Limiti,Voto funzionalita,Voto completezza,Voto grafica,Esito
+app.py,Python Streamlit,Applicazione web APP 08_07 BPlan,Unico punto di avvio dashboard tabelle report e download,Da integrare con database reale e API mail,9,8,9,Consigliato
+requirements.txt,Configurazione,Librerie necessarie per Streamlit e PDF,Semplice compatibile con Streamlit Cloud,Da aggiornare se si aggiungono OCR o IA,8,8,7,Necessario
+.streamlit/config.toml,Configurazione tema,Palette blu rame e settaggi app,Coerenza grafica FinancePlus,Non sostituisce branding avanzato,7,7,9,Necessario
+data/moduli_app_08_07.csv,Dati,Tabelle moduli voti e priorita,Facile da modificare anche senza programmare,Serve manutenzione manuale,8,8,7,Consigliato
+assets/Sintesi_Illustrativa_APP_08_07_BPlan.pdf,PDF,Guida illustrativa sintetica del progetto,Documento già pronto per banca cliente o sviluppatore,Non è dinamico,8,9,9,Consigliato
+README.md,Guida,Installazione GitHub e Streamlit Cloud,Passaggi chiari per pubblicazione,Da adattare al repository reale,7,8,7,Consigliato

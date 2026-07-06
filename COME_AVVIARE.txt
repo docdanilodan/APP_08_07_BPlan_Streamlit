@@ -1,0 +1,16 @@
+COME FAR PARTIRE APP 08_07 BPLAN STREAMLIT
+
+1. Apri il prompt dei comandi nella cartella APP_08_07_BPlan_Streamlit.
+2. Installa le librerie:
+   pip install -r requirements.txt
+3. Avvia il programma:
+   streamlit run app.py
+4. Il browser aprira' la dashboard.
+
+PER STREAMLIT CLOUD
+
+1. Carica la cartella su GitHub.
+2. Vai su Streamlit Cloud.
+3. Collega il repository.
+4. Main file: app.py
+5. Deploy.
